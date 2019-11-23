@@ -44,3 +44,5 @@ Luôn sử dụng version để khi bạn cần nâng cấp API mà vẫn hỗ t
 Snake_case hay camelCase
 Việc sử dụng snake case hay camel case chủ yếu do sở thích của lập trình viên thôi, không có lý do gì để phân định được. Nhiều nghiên cứu chỉ ra rằng snake_case dễ đọc hơn camelCase khoảng 20% và rất nhiều những API phổ biến đều sử dụng snake_case.
 
+
+
